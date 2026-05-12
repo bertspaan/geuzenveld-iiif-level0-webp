@@ -1,6 +1,6 @@
 {
   "@context": "http://iiif.io/api/image/3/context.json",
-  "id": "https://iiif.allmaps.org/test",
+  "id": "https://bertspaan.nl/geuzenveld-iiif-level0-webp",
   "type": "ImageService3",
   "protocol": "http://iiif.io/api/image",
   "profile": "level0",
