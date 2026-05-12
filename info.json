@@ -1,0 +1,38 @@
+{
+  "@context": "http://iiif.io/api/image/3/context.json",
+  "id": "https://iiif.allmaps.org/test",
+  "type": "ImageService3",
+  "protocol": "http://iiif.io/api/image",
+  "profile": "level0",
+  "width": 11564,
+  "height": 6460,
+  "maxWidth": 8192,
+  "maxHeight": 4576,
+  "extraFormats": [
+    "webp"
+  ],
+  "preferredFormats": [
+    "webp",
+    "jpg"
+  ],
+  "sizes": [
+    {
+      "width": 8192,
+      "height": 4576
+    }
+  ],
+  "tiles": [
+    {
+      "width": 512,
+      "height": 512,
+      "scaleFactors": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    }
+  ]
+}
